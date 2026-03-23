@@ -3,7 +3,7 @@
 import hashlib
 import os
 
-# ---------------- ENCRYPT / DECRYPT ----------------
+
 
 def encrypt_data(data, key):
     encrypted = b""
@@ -19,7 +19,7 @@ def decrypt_data(data, key):
     return decrypted
 
 
-# ---------------- MENU ----------------
+
 
 def menu():
     print("\n----- Secure File Sharing System -----")
@@ -28,13 +28,12 @@ def menu():
     print("3. Exit")
 
 
-# ---------------- PASSWORD HASH ----------------
+
 
 def hash_password(password):
     return hashlib.sha256(password.encode()).hexdigest()
 
 
-# ---------------- REGISTER ----------------
 
 def register():
     username = input("Enter username: ")
@@ -47,7 +46,7 @@ def register():
     print("✅ User registered successfully")
 
 
-# ---------------- UPLOAD FILE ----------------
+
 
 def upload_file(username):
     file_path = input("Enter full file path: ")
@@ -78,7 +77,7 @@ def upload_file(username):
     print("✅ File uploaded & encrypted successfully")
 
 
-# ---------------- VIEW MY FILES ----------------
+
 
 def view_my_files(username):
     print("\n----- MY FILES -----")
@@ -106,7 +105,7 @@ def view_my_files(username):
         print("No files found for this user")
 
 
-# ---------------- DOWNLOAD FILE ----------------
+
 
 def download_file(username):
     file_name = input("Enter file name to download: ")
@@ -131,7 +130,7 @@ def download_file(username):
     print("✅ File decrypted & downloaded as:", save_name)
 
 
-# ---------------- DASHBOARD ----------------
+
 
 def dashboard(username):
     while True:
@@ -188,7 +187,7 @@ def login():
     print("❌ Login failed")
 
 
-# ---------------- MAIN LOOP ----------------
+
 
 while True:
     menu()
